@@ -1,138 +1,92 @@
-<!-- ============================================================ -->
-<!-- HEADER BANNER: NAMEKIAN GREEN PALETTE                         -->
-<!-- ============================================================ -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:059669,100:10b981&height=220&section=header&text=Andre%20Saputra&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer&descAlignY=58&descAlign=50" width="100%" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner-dark.gif" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light.gif" />
+  <img width="100%" src="./assets/hero-banner-dark.gif" alt="Lo-Fi Desk Header with Frieren Avatar" />
+</picture>
 
-<!-- ============================================================ -->
-<!-- TYPING BADGE & VISITOR METRICS                               -->
-<!-- ============================================================ -->
-<div align="center">
-  <a href="https://github.com/NamekianPiccolo">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=10B981&center=true&vCenter=true&width=540&lines=Software+Engineer+%7C+Web+%26;MediaPipe+ML+%E2%80%A2+Modern+Laravel+%E2%80%A2+Node.js;Zero+AI+Slop%3A+Membangun+sistem+yang+berdaya+guna" alt="Typing SVG" />
-  </a>
-  <br/>
-  <a href="https://github.com/NamekianPiccolo">
-    <img src="https://komarev.com/ghpvc/?username=NamekianPiccolo&label=Profile%20Views&color=10b981&style=flat-square" alt="Profile Views" />
-  </a>
-</div>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/name-prompt-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/name-prompt-light.svg" />
+    <img width="260" src="./assets/name-prompt-dark.svg" alt="> Andre Saputra_" />
+  </picture>
+</p>
 
-<br/>
+<p>Always learning, always building. Every project is a chance to explore new ideas, improve my craft, and create something useful. Feel free to reach out because I am always open to collaboration and new challenges.</p>
 
-<!-- ============================================================ -->
-<!-- ABOUT ME (DIRECT, TECHNICAL & AUTHENTIC)                     -->
-<!-- ============================================================ -->
-##  About Me
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/icon-user-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/icon-user-light.svg" />
+    <img width="18" height="18" align="absmiddle" src="./assets/icon-user-dark.svg" alt="" />
+  </picture>
+  Profile
+</h2>
 
-```yaml
-identity:
-  name: Andre Saputra
-  alias: NamekSeijin
-  role: Software Engineer & Web Developer
-  base: Indonesia (Open for Remote & Collaboration)
-  philosophy: "The true elegance of code is measured by the seamless experience of the user."
+```js
+{
+  role: "Full Stack Developer",
+  country: "Indonesia",
+  status: "Student"
+}
 ```
 
-Gw Adalah Gw
-
-
-<br/>
-
-<!-- ============================================================ -->
-<!-- FEATURED FLAGSHIP PROJECTS (BUKTI KERJA NYATA)               -->
-<!-- ============================================================ -->
-
-<br/>
-
-<!-- ============================================================ -->
-<!-- TECH ARSENAL & TOOLS                                         -->
-<!-- ============================================================ -->
-## Tech Arsenal & Workspace
-
-### 💻 Bahasa Pemrograman
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,rust" />
-  </a>
-</p>
-
-### ⚙️ Frameworks & Libraries
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=laravel,nodejs,express,bootstrap,tailwind" />
-  </a>
-</p>
-
-### 🗄️ Database, Mobile & DevOps
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,git,github,postman,vscode" />
-  </a>
-</p>
-
-<br/>
-
-<!-- ============================================================ -->
-<!-- GITHUB TELEMETRY & CONTRIBUTION GRAPH                        -->
-<!-- ============================================================ -->
-## 📊 Telemetri GitHub & Kontribusi
-
-<div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <img height="185em" src="https://github-stats-extended.vercel.app/api?username=NamekianPiccolo&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=10b981&text_color=c9d1d9" alt="GitHub Stats" />
-      </td>
-      <td>
-        <img height="185em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NamekianPiccolo&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=10b981&text_color=c9d1d9" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-
-  <br/>
-
-  <img src="https://streak-stats.demolab.com/?user=NamekianPiccolo&theme=radical&hide_border=true&background=0d1117&ring=10b981&fire=10b981&currStreakLabel=10b981" alt="GitHub Streak Stats" />
-</div>
-
-<br/>
-
-<!-- ============================================================ -->
-<!-- CONTRIBUTION GRAPH SNAKE ANIMATION                           -->
-<!-- ============================================================ -->
-
-<div align="center">
+<h2>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NamekianPiccolo/NamekianPiccolo/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NamekianPiccolo/NamekianPiccolo/output/github-contribution-grid-snake.svg">
-    <img alt="Snake Contribution Graph Animation" src="https://raw.githubusercontent.com/NamekianPiccolo/NamekianPiccolo/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/icon-laptop-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/icon-laptop-light.svg" />
+    <img width="18" height="18" align="absmiddle" src="./assets/icon-laptop-dark.svg" alt="" />
   </picture>
-</div>
+  Tech Stack
+</h2>
 
-<br/>
+<p align="center">
+  <img height="24" src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img height="24" src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
+  <img height="24" src="https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
+  <img height="24" src="https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img height="24" src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+  <img height="24" src="https://img.shields.io/badge/Rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img height="24" src="https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img height="24" src="https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img height="24" src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img height="24" src="https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js" />
+  <img height="24" src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img height="24" src="https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img height="24" src="https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
+  <img height="24" src="https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img height="24" src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img height="24" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img height="24" src="https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img height="24" src="https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img height="24" src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img height="24" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+</p>
 
-<!-- ============================================================ -->
-<!-- CONNECT WITH ME (VERIFIED CHANNELS)                          -->
-<!-- ============================================================ -->
-<div align="center">
-  <a href="https://github.com/NamekianPiccolo" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-NamekianPiccolo-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/lang-bar-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/lang-bar-light.svg" />
+    <img width="100%" src="./assets/lang-bar-dark.svg" alt="GitHub Repository Language Composition" />
+  </picture>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NamekianPiccolo/NamekianPiccolo/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NamekianPiccolo/NamekianPiccolo/output/github-contribution-grid-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/NamekianPiccolo/NamekianPiccolo/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Grid Snake" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/NamekianPiccolo" target="_blank" rel="noopener noreferrer">
+    <img height="26" src="https://img.shields.io/badge/GitHub-NamekianPiccolo-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub NamekianPiccolo" />
   </a>
-  &nbsp;
-  <a href="https://www.instagram.com/namekian05?igsh=d2Q3bXo0YXU1a2V2&utm_source=ig_contact_invite" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-@namekian05-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <a href="https://www.instagram.com/namekian05" target="_blank" rel="noopener noreferrer">
+    <img height="26" src="https://img.shields.io/badge/Instagram-%40namekian05-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @namekian05" />
   </a>
-  &nbsp;
-  <a href="https://github.com/NamekianPiccolo/mycv" target="_blank">
-    <img src="https://img.shields.io/badge/Interactive_Portfolio-Live_Demo-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MyCV" />
+  <a href="https://github.com/NamekianPiccolo/mycv" target="_blank" rel="noopener noreferrer">
+    <img height="26" src="https://img.shields.io/badge/Portfolio-MyCV-2d5a73?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio MyCV" />
   </a>
-</div>
-
-<br/>
-
-<!-- ============================================================ -->
-<!-- FOOTER BANNER                                                -->
-<!-- ============================================================ -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:059669,100:10b981&height=100&section=footer" width="100%" />
-</div>
+</p>
