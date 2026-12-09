@@ -8,7 +8,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/name-prompt-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/name-prompt-light.svg" />
-    <img width="260" src="./assets/name-prompt-dark.svg" alt="> Andre Saputra_" />
+    <img width="380" src="./assets/name-prompt-dark.svg" alt="> Andre Saputra_" />
   </picture>
 </p>
 
